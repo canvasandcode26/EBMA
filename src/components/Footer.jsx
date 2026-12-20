@@ -58,7 +58,7 @@ export default function Footer({ onOpenDonate }) {
               </li>
               <li style={{ display: 'flex', gap: 8 }}>
                 <Phone size={16} style={{ flexShrink: 0, marginTop: 3 }} />
-                <span>+91 98540 12345</span>
+                <span>+91 9620002481</span>
               </li>
               <li style={{ display: 'flex', gap: 8 }}>
                 <Mail size={16} style={{ flexShrink: 0, marginTop: 3 }} />
