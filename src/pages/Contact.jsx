@@ -51,7 +51,7 @@ export default function Contact() {
                 <div>
                   <h3 style={{ fontSize: '1.1rem', marginBottom: 4 }}>Phone & Patient Helpline</h3>
                   <p style={{ color: 'var(--text-secondary)', fontSize: '0.94rem' }}>
-                    +91 98540 12345
+                    +91 9620002481
                   </p>
                 </div>
               </div>
